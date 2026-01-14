@@ -1,5 +1,5 @@
 ## Heya! 👋
-My peers calls me Dihyan, I am a fresh graduate looking for new jobs and opportunity in Front-end Development field!
+My peers calls me Dihyan, I am a fresh graduate looking for new jobs and opportunity in IT field!
 
 - 🔭 I’m currently learning react and typescript also docker, soon Three.JS!
 - ❤️ I love tech, playing games, reading, and playing music
