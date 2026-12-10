@@ -1,7 +1,7 @@
 ## Heya! 👋
 My peers calls me Dihyan, I am a fresh graduate looking for new jobs and opportunity in IT field!
 
-- 🔭 I’m currently learning react and typescript also docker, soon Three.JS!
+- 🔭 Currently learning about CPE, GCP especially
 - ❤️ I love tech, playing games, reading, and playing music
 - 📫 How to reach me : [email me](ndihyan@gmail.com) / [find me on Linkedin](https://www.linkedin.com/in/nathanael-dihyan/)
 
