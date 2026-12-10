@@ -1,5 +1,5 @@
 ## Heya! 👋
-My peers calls me Dihyan, I am a fresh graduate looking for new jobs and opportunity in IT field!
+My peers calls me Dihyan, I am currently on a trainee program on a banking company in ID
 
 - 🔭 Currently learning about CPE, GCP especially
 - ❤️ I love tech, playing games, reading, and playing music
